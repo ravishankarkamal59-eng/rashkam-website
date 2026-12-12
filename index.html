@@ -119,7 +119,42 @@
   </section>
 
   <section class="contact section" id="contact">
-    <div class="contact-box"><div class="section-kicker">07 / LET'S CONNECT</div><h2>Have an idea?<br><em>Let's explore it.</em></h2><p>Tell us what you are trying to build. We can discuss a suitable next step.</p><p class="hi">आपके पास कोई विचार या प्रोजेक्ट है? हमें उसके बारे में बताएँ।</p><a class="btn btn-gold" href="mailto:ravishankarkamal59@gmail.com?subject=Project%20Enquiry">Start a conversation <span>↗</span></a><small>Email address is a placeholder until an official contact email is configured.</small></div>
+    <div class="contact-box">
+      <div class="section-kicker">07 / LET'S CONNECT</div>
+      <h2>Have an idea?<br><em>Let's explore it.</em></h2>
+      <p>Tell us what you are trying to build. We can discuss a suitable next step.</p>
+      <p class="hi">आपके पास कोई विचार या प्रोजेक्ट है? हमें उसके बारे में बताएँ।</p>
+
+      <form class="contact-form" action="https://formsubmit.co/ravishankarkamal59@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New enquiry from RASHKAM Website">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" class="form-honey" tabindex="-1" autocomplete="off">
+
+        <label for="contact-name">Your Name / आपका नाम</label>
+        <input id="contact-name" type="text" name="name" placeholder="Enter your name" required maxlength="100">
+
+        <label for="contact-email">Email Address / ईमेल</label>
+        <input id="contact-email" type="email" name="email" placeholder="you@example.com" required maxlength="150">
+
+        <label for="contact-type">Enquiry Type / पूछताछ का प्रकार</label>
+        <select id="contact-type" name="enquiry_type" required>
+          <option value="">Select an enquiry type</option>
+          <option>Business Enquiry</option>
+          <option>Technology & AI</option>
+          <option>Research & Education</option>
+          <option>Website & Digital Services</option>
+          <option>Partnership</option>
+          <option>Other</option>
+        </select>
+
+        <label for="contact-message">Your Message / आपका संदेश</label>
+        <textarea id="contact-message" name="message" rows="6" placeholder="Write your message here..." required maxlength="5000"></textarea>
+
+        <button class="btn btn-gold contact-submit" type="submit">Send Message <span>↗</span></button>
+      </form>
+      <p class="contact-email">You can also email us: <a href="mailto:ravishankarkamal59@gmail.com">ravishankarkamal59@gmail.com</a></p>
+      <small>By submitting, you agree that your details will be processed to respond to your enquiry. Form delivery is handled by FormSubmit.</small>
+    </div>
   </section>
 </main>
 
