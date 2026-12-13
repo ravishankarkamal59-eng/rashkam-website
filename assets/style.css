@@ -1,8 +1,8 @@
 /* RASHKAM — Premium Navy, Ivory & Champagne Gold Theme */
 :root{
-  --bg:#f4f6fa;
+  --bg:#ffffff;
   --panel:#ffffff;
-  --panel2:#edf1f6;
+  --panel2:#ffffff;
   --gold:#b68a3a;
   --gold2:#d8b56f;
   --white:#17243a;
@@ -12,7 +12,7 @@
   --navy:#14233b;
   --navy2:#1c3150;
   --ink:#17243a;
-  --soft:#f8f9fc;
+  --soft:#ffffff;
   --shadow:0 16px 42px rgba(24,39,63,.08);
 }
 *{box-sizing:border-box}
@@ -32,7 +32,7 @@ img{max-width:100%;height:auto}
 .main-nav .nav-cta{border:1px solid var(--gold);border-radius:5px;padding:9px 17px;color:#8e6729;background:#fffaf0}
 .menu-toggle{display:none;background:#fff;border:1px solid var(--line);border-radius:5px;color:var(--navy);font-size:23px;padding:5px 11px}
 .section{padding:100px max(6vw,24px);max-width:1500px;margin:auto}
-.hero{min-height:610px;display:flex;align-items:center;position:relative;overflow:hidden;padding-top:80px;padding-bottom:95px;background:linear-gradient(115deg,#fff 0%,#f3f6fb 62%,#e9eef6 100%)}
+.hero{min-height:610px;display:flex;align-items:center;position:relative;overflow:hidden;padding-top:80px;padding-bottom:95px;background:#ffffff}
 .hero-content{max-width:660px;position:relative;z-index:2}
 .hero-glow{position:absolute;width:650px;height:650px;border-radius:50%;background:radial-gradient(circle,rgba(213,177,112,.23),transparent 67%);right:2%;top:0}
 .eyebrow,.section-kicker,.product-type{font-size:10px;letter-spacing:2.3px;color:#9a712f;font-weight:800}
@@ -68,7 +68,7 @@ h2{font-size:clamp(35px,4.8vw,58px);line-height:1.14;letter-spacing:-1.8px;margi
 .large-copy{font-size:20px;line-height:1.6;color:#35445c}
 .muted{color:var(--muted)}
 .text-link{display:inline-flex;gap:22px;align-items:center;color:#9a712f;font-size:12px;font-weight:750;margin-top:15px;border-bottom:1px solid #c7a66a;padding-bottom:8px}
-.business{background:#edf1f6;max-width:none}
+.business{background:#ffffff;max-width:none}
 .business>*{max-width:1180px;margin-left:auto;margin-right:auto}
 .section-head{margin-bottom:45px}
 .head-note{max-width:330px;font-size:14px;color:#647086}
@@ -109,7 +109,7 @@ h2{font-size:clamp(35px,4.8vw,58px);line-height:1.14;letter-spacing:-1.8px;margi
 .vision-points p{border-bottom:1px solid var(--line);padding:14px 0;color:#59677d;font-size:13px}
 .vision-points b{color:#a77b31;margin-right:20px}
 .contact{padding-top:50px}
-.contact-box{border:1px solid #d9c394;border-radius:10px;padding:60px;background:linear-gradient(120deg,#fff 0%,#f4f6fa 70%,#f5efe2 100%);box-shadow:var(--shadow)}
+.contact-box{border:1px solid #d9c394;border-radius:10px;padding:60px;background:#ffffff;box-shadow:var(--shadow)}
 .contact-box h2{font-size:clamp(40px,5.5vw,66px)}
 .contact-box>p{color:#647086;max-width:550px}
 .contact-box small{display:block;color:#7c8798;font-size:10px;margin-top:18px}
